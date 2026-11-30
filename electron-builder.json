@@ -1,0 +1,11 @@
+{
+  "appId": "app.offgrid.desktop",
+  "productName": "Offgrid",
+  "directories": { "output": "release", "buildResources": "build" },
+  "artifactName": "Offgrid-${version}-${os}-${arch}.${ext}",
+  "npmRebuild": false,
+  "mac": { "target": "dmg", "icon": "build/icon.icns", "identity": null },
+  "dmg": { "sign": false },
+  "win": { "target": ["nsis", "zip"], "icon": "build/icon.ico" },
+  "nsis": { "oneClick": false, "perMachine": false, "allowToChangeInstallationDirectory": true, "deleteAppDataOnUninstall": false }
+}

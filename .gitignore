@@ -1,0 +1,8 @@
+node_modules
+dist
+qvac
+out
+release
+coverage
+.DS_Store
+*.log
