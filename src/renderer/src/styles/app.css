@@ -130,7 +130,9 @@ h1, h2 { font-weight: 600; text-wrap: balance; }
 .hljs-number, .hljs-literal, .hljs-symbol, .hljs-variable { color: light-dark(#9a5a0c, #f0bd74); }
 .hljs-title, .hljs-type, .hljs-section { color: light-dark(#2f4a9d, #9ab8fa); }
 
-.composer-dock { flex: none; width: 100%; max-width: 760px; margin: 0 auto; padding: 0 28px 12px; }
+/* Messages use content-visibility, which paints each one in its own layer above plain blocks, so the dock sits on a
+   layer of its own; the top padding leaves room for the focus ring that is drawn outside the composer. */
+.composer-dock { position: relative; z-index: 1; flex: none; width: 100%; max-width: 760px; margin: 0 auto; padding: 4px 28px 12px; }
 .composer-dock > .quiet { padding-top: 8px; text-align: center; }
 .composer { padding: 12px; border-radius: 16px; background: var(--raised); box-shadow: 0 0 0 1px var(--line), 0 4px 18px rgb(20 30 60 / .06); }
 .composer:focus-within { box-shadow: 0 0 0 2px var(--accent); }
