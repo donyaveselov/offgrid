@@ -45,6 +45,7 @@ npm run dev
 | --- | --- |
 | `npm test` | Unit tests |
 | `npm run test:e2e` | Drives the real app with a real model (downloads 382 MB) |
+| `npm run build:demo` | Web preview in `dist/demo`: the real interface with sample data, no engine. Any folder or sub-path serves it |
 | `node scripts/demo.mjs <executable>` | Records `docs/demo.gif` again (needs ffmpeg) |
 | `npm run package` | App for this machine, in `out/` |
 | `npm run dist:mac` | DMG installers for Apple silicon and Intel, in `release/` |

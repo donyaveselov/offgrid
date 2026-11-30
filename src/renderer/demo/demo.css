@@ -1,0 +1,11 @@
+/* The web preview's notice, in the app's own colours (app.css). */
+.demo-notice {
+  margin: auto; max-width: min(420px, calc(100vw - 32px)); padding: 22px 24px 20px; border: 0; border-radius: 14px;
+  background: var(--raised); color: var(--ink); box-shadow: 0 0 0 1px var(--line), 0 18px 48px rgb(0 0 0 / .28);
+}
+.demo-notice::backdrop { background: rgb(10 14 24 / .45); }
+.demo-notice h2 { font-size: 18px; letter-spacing: -.01em; }
+.demo-notice p { margin-top: 8px; font-size: 14px; }
+.demo-notice .demo-why { color: var(--soft); }
+.demo-notice .row { margin-top: 18px; }
+.demo-notice a.primary { text-decoration: none; }
